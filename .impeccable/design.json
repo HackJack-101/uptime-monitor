@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T15:14:27+00:00",
+  "title": "Design System: Uptime Monitor",
+  "extensions": {
+    "colorMeta": {
+      "brand-indigo": {
+        "role": "primary",
+        "displayName": "Brand Indigo",
+        "canonical": "var(--color-brand-600)",
+        "tonalRamp": [
+          "#312e81",
+          "#3730a3",
+          "#4338ca",
+          "#4f46e5",
+          "#6366f1",
+          "#818cf8",
+          "#c7d2fe",
+          "#eef2ff"
+        ]
+      },
+      "brand-indigo-deep": {
+        "role": "primary",
+        "displayName": "Brand Indigo Deep",
+        "canonical": "var(--color-brand-700)",
+        "tonalRamp": [
+          "#312e81",
+          "#3730a3",
+          "#4338ca",
+          "#4f46e5",
+          "#6366f1",
+          "#818cf8",
+          "#c7d2fe",
+          "#eef2ff"
+        ]
+      },
+      "brand-indigo-bright": {
+        "role": "primary",
+        "displayName": "Brand Indigo Bright",
+        "canonical": "var(--color-brand-500)",
+        "tonalRamp": [
+          "#312e81",
+          "#3730a3",
+          "#4338ca",
+          "#4f46e5",
+          "#6366f1",
+          "#818cf8",
+          "#c7d2fe",
+          "#eef2ff"
+        ]
+      },
+      "brand-indigo-soft": {
+        "role": "primary",
+        "displayName": "Brand Indigo Soft",
+        "canonical": "var(--color-brand-50)",
+        "tonalRamp": [
+          "#312e81",
+          "#3730a3",
+          "#4338ca",
+          "#4f46e5",
+          "#6366f1",
+          "#818cf8",
+          "#c7d2fe",
+          "#eef2ff"
+        ]
+      },
+      "status-up": {
+        "role": "status",
+        "displayName": "Up Green",
+        "canonical": "var(--color-emerald-500)",
+        "tonalRamp": [
+          "#064e3b",
+          "#065f46",
+          "#047857",
+          "#059669",
+          "#10b981",
+          "#34d399",
+          "#a7f3d0",
+          "#ecfdf5"
+        ]
+      },
+      "status-down": {
+        "role": "status",
+        "displayName": "Down Red",
+        "canonical": "var(--color-rose-500)",
+        "tonalRamp": [
+          "#881337",
+          "#9f1239",
+          "#be123c",
+          "#e11d48",
+          "#f43f5e",
+          "#fb7185",
+          "#fecdd3",
+          "#fff1f2"
+        ]
+      },
+      "status-degraded": {
+        "role": "status",
+        "displayName": "Degraded Amber",
+        "canonical": "var(--color-amber-500)",
+        "tonalRamp": [
+          "#78350f",
+          "#92400e",
+          "#b45309",
+          "#d97706",
+          "#f59e0b",
+          "#fbbf24",
+          "#fde68a",
+          "#fffbeb"
+        ]
+      },
+      "status-pending": {
+        "role": "status",
+        "displayName": "Pending Sky",
+        "canonical": "var(--color-sky-400)",
+        "tonalRamp": [
+          "#0c4a6e",
+          "#075985",
+          "#0369a1",
+          "#0284c7",
+          "#0ea5e9",
+          "#38bdf8",
+          "#bae6fd",
+          "#f0f9ff"
+        ]
+      },
+      "status-paused": {
+        "role": "status",
+        "displayName": "Paused Gray",
+        "canonical": "var(--color-zinc-400)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "danger": {
+        "role": "status",
+        "displayName": "Danger Red",
+        "canonical": "var(--color-rose-600)",
+        "tonalRamp": [
+          "#881337",
+          "#9f1239",
+          "#be123c",
+          "#e11d48",
+          "#f43f5e",
+          "#fb7185",
+          "#fecdd3",
+          "#fff1f2"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "var(--color-zinc-50)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "var(--color-zinc-200)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "well": {
+        "role": "neutral",
+        "displayName": "Well",
+        "canonical": "var(--color-zinc-100)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "var(--color-zinc-900)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "var(--color-zinc-500)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Ink Faint",
+        "canonical": "var(--color-zinc-400)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "var(--color-zinc-950)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "night-surface": {
+        "role": "neutral",
+        "displayName": "Night Surface",
+        "canonical": "var(--color-zinc-900)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "night-hairline": {
+        "role": "neutral",
+        "displayName": "Night Hairline",
+        "canonical": "var(--color-zinc-800)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "var(--color-zinc-100)",
+        "tonalRamp": [
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#52525b",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f4f4f5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "page-title": {
+        "displayName": "Page title",
+        "purpose": "One per page in PageHeader, truncated on one line."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Dashboard summary numbers, tabular figures."
+      },
+      "card-title": {
+        "displayName": "Card title",
+        "purpose": "CardHeader titles and in-card section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "List rows, descriptions, dialog text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Stat labels, badges, help and errors, small buttons."
+      },
+      "micro": {
+        "displayName": "Micro",
+        "purpose": "Chart axes and build info."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "SHAs, keys, textareas, raw values."
+      }
+    },
+    "shadows": [
+      {
+        "name": "xs",
+        "value": "0 1px 2px rgb(0 0 0 / 0.05)",
+        "purpose": "Resting cards, secondary buttons, inputs."
+      },
+      {
+        "name": "sm",
+        "value": "0 1px 3px rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+        "purpose": "Primary/danger buttons, selected segment, logo tile."
+      },
+      {
+        "name": "lg",
+        "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+        "purpose": "Toasts, chart tooltips."
+      },
+      {
+        "name": "2xl",
+        "value": "0 25px 50px -12px rgb(0 0 0 / 0.25)",
+        "purpose": "Modals and mobile drawer."
+      }
+    ],
+    "motion": [
+      {
+        "name": "fade-in",
+        "value": "150ms ease-out",
+        "purpose": "Scrims behind modals and drawer."
+      },
+      {
+        "name": "slide-up",
+        "value": "200ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Modals, drawer, toasts (8px rise, 0.98 scale)."
+      },
+      {
+        "name": "pulse-ring",
+        "value": "2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        "purpose": "Up/down status dots only."
+      },
+      {
+        "name": "colors",
+        "value": "150ms (Tailwind transition-colors)",
+        "purpose": "Hover states."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action of a view: save, create, add monitor.",
+      "html": "<button class=\"ds-btn ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg> Add monitor</button>",
+      "css": ".ds-btn { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; display:inline-flex; align-items:center; justify-content:center; gap:8px; height:40px; padding:0 16px; border:0; border-radius:8px; font-size:14px; font-weight:500; cursor:pointer; transition:background-color .15s; } .ds-btn-primary { background:#4f46e5; color:#fff; box-shadow:0 1px 3px rgb(0 0 0/.1),0 1px 2px -1px rgb(0 0 0/.1); } .ds-btn-primary:hover { background:#4338ca; } .ds-btn-primary:active { background:#3730a3; } .ds-btn:focus-visible { outline:2px solid #6366f1; outline-offset:2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Default button for everything that isn't the main action.",
+      "html": "<button class=\"ds-btn2\">Cancel</button>",
+      "css": ".ds-btn2 { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; display:inline-flex; align-items:center; height:40px; padding:0 16px; border:0; border-radius:8px; font-size:14px; font-weight:500; background:#fff; color:#27272a; box-shadow:inset 0 0 0 1px #e4e4e7,0 1px 2px rgb(0 0 0/.05); cursor:pointer; transition:background-color .15s; } .ds-btn2:hover { background:#fafafa; } .ds-btn2:active { background:#f4f4f5; } .ds-btn2:focus-visible { outline:2px solid #6366f1; outline-offset:2px; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Only to confirm a destructive action in ConfirmDialog.",
+      "html": "<button class=\"ds-btn-danger\">Delete</button>",
+      "css": ".ds-btn-danger { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; display:inline-flex; align-items:center; height:40px; padding:0 16px; border:0; border-radius:8px; font-size:14px; font-weight:500; background:#e11d48; color:#fff; box-shadow:0 1px 3px rgb(0 0 0/.1); cursor:pointer; transition:background-color .15s; } .ds-btn-danger:hover { background:#be123c; } .ds-btn-danger:active { background:#9f1239; } .ds-btn-danger:focus-visible { outline:2px solid #6366f1; outline-offset:2px; }"
+    },
+    {
+      "name": "Input Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Label, inset-ring input, help text.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-url\">URL</label><input id=\"ds-url\" class=\"ds-input\" placeholder=\"https://example.com\"><p class=\"ds-help\">Checked every 60 s.</p></div>",
+      "css": ".ds-field { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; display:grid; gap:6px; max-width:320px; } .ds-label { font-size:14px; font-weight:500; color:#27272a; } .ds-input { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; height:40px; padding:8px 12px; border:0; border-radius:8px; background:#fff; color:#18181b; font-size:14px; box-shadow:inset 0 0 0 1px #e4e4e7,0 1px 2px rgb(0 0 0/.05); } .ds-input::placeholder { color:#a1a1aa; } .ds-input:hover { box-shadow:inset 0 0 0 1px #d4d4d8,0 1px 2px rgb(0 0 0/.05); } .ds-input:active { box-shadow:inset 0 0 0 1px #a1a1aa; } .ds-input:focus, .ds-input:focus-visible { outline:none; box-shadow:inset 0 0 0 2px #6366f1; } .ds-help { margin:0; font-size:12px; color:#71717a; }"
+    },
+    {
+      "name": "Status Badge",
+      "kind": "chip",
+      "refersTo": "badge",
+      "description": "Status in words with a static dot, one tone per state.",
+      "html": "<span class=\"ds-badge ds-up\"><span class=\"ds-dot\"></span>Up</span> <span class=\"ds-badge ds-down\"><span class=\"ds-dot\"></span>Down</span> <span class=\"ds-badge ds-deg\"><span class=\"ds-dot\"></span>Degraded</span>",
+      "css": ".ds-badge { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border-radius:6px; font-size:12px; font-weight:500; } .ds-dot { width:6px; height:6px; border-radius:9999px; } .ds-up { background:#ecfdf5; color:#047857; box-shadow:inset 0 0 0 1px #a7f3d0; } .ds-up .ds-dot { background:#10b981; } .ds-down { background:#fff1f2; color:#be123c; box-shadow:inset 0 0 0 1px #fecdd3; } .ds-down .ds-dot { background:#f43f5e; } .ds-deg { background:#fffbeb; color:#b45309; box-shadow:inset 0 0 0 1px #fde68a; } .ds-deg .ds-dot { background:#f59e0b; } .ds-badge:hover { filter:saturate(1.1); } .ds-badge:active { filter:none; } .ds-badge:focus-visible { outline:2px solid #6366f1; outline-offset:2px; }"
+    },
+    {
+      "name": "Heartbeat Bar",
+      "kind": "custom",
+      "refersTo": "status-dot",
+      "description": "Signature glyph: the latest 30 checks as thin status-coloured bars.",
+      "html": "<div class=\"ds-beats\" role=\"img\" aria-label=\"Last 30 checks\" tabindex=\"0\"><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-down\"></span><span class=\"ds-beat ds-beat-down\"></span><span class=\"ds-beat ds-beat-degraded\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span><span class=\"ds-beat ds-beat-up\"></span></div>",
+      "css": ".ds-beats { display:flex; align-items:stretch; gap:3px; height:28px; max-width:360px; } .ds-beat { flex:1; border-radius:2px; transition:opacity .15s; } .ds-beat:hover { opacity:.7; } .ds-beat:active { opacity:.5; } .ds-beats:focus-visible { outline:2px solid #6366f1; outline-offset:2px; } .ds-beat-up { background:#10b981; } .ds-beat-down { background:#f43f5e; } .ds-beat-degraded { background:#f59e0b; }"
+    },
+    {
+      "name": "Monitor Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Card with a header row, used for lists and panels.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-h\"><h3>Monitors</h3><span class=\"ds-meta\">12 / 12 up</span></div><a class=\"ds-row\" href=\"#\"><span class=\"ds-sdot\"></span><span class=\"ds-name\">cloud.example.com</span><span class=\"ds-ms\">142 ms</span></a></div>",
+      "css": ".ds-card { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; max-width:420px; border:1px solid rgb(228 228 231/.8); border-radius:16px; background:#fff; box-shadow:0 1px 2px rgb(0 0 0/.05); overflow:hidden; color:#18181b; } .ds-card-h { display:flex; justify-content:space-between; align-items:center; padding:16px 20px; border-bottom:1px solid #f4f4f5; } .ds-card-h h3 { margin:0; font-size:14px; font-weight:600; } .ds-meta { font-size:12px; color:#71717a; font-variant-numeric:tabular-nums; } .ds-row { display:flex; align-items:center; gap:10px; padding:12px 20px; color:inherit; text-decoration:none; font-size:14px; } .ds-row:hover { background:#fafafa; } .ds-row:active { background:#f4f4f5; } .ds-row:focus-visible { outline:2px solid #6366f1; outline-offset:-2px; } .ds-sdot { width:10px; height:10px; border-radius:9999px; background:#10b981; } .ds-name { flex:1; font-weight:500; } .ds-ms { font-size:12px; color:#71717a; font-variant-numeric:tabular-nums; }"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "description": "Underlined tabs, 2px indigo on the active one.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\">Overview</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Incidents</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Settings</button></div>",
+      "css": ".ds-tabs { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; display:inline-flex; gap:4px; border-bottom:1px solid #e4e4e7; } .ds-tab { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; margin-bottom:-1px; padding:10px 12px; border:0; border-bottom:2px solid transparent; background:none; font-size:14px; font-weight:500; color:#71717a; cursor:pointer; transition:color .15s; } .ds-tab:hover { color:#27272a; } .ds-tab:active { color:#18181b; } .ds-tab[aria-selected=true] { border-color:#4f46e5; color:#18181b; } .ds-tab:focus-visible { outline:2px solid #6366f1; outline-offset:2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Pocket Status Board",
+    "overview": "The app is a status board you carry in your pocket. Most of the time it is opened on a phone seconds after an alert, so every screen answers three questions before anything else: what is down, since when, and has it recovered. The board stays calm. Neutral zinc surfaces and thin hairlines hold dense, technical information without shouting, and the only strong colour comes from status: green when up, red when down, amber when degraded. One indigo accent marks what you can act on.\n\nCalm and dense at the same time. Pack information tightly (12px labels, 14px body, tabular figures, monospace for identifiers), but let neutral space and quiet surfaces carry it, so a full screen still reads as orderly. Precision comes from exact numbers and consistent rhythm, not decoration.\n\nThis is not a Grafana-style NOC wall. No dark neon panels, no screens full of competing charts, no glowing accents. Charts are there to support a decision and are shown one at a time, where they answer a question.",
+    "keyCharacteristics": [
+      "Status colour is the loudest thing on any screen, and it always means a state.",
+      "Neutral zinc surfaces, hairline borders, almost no shadow.",
+      "Compact type with tabular figures. Monospace for hashes, SHAs and raw values.",
+      "Phone-first: 16px inputs on iOS, safe-area padding, bottom-sheet modals, stacked actions.",
+      "Light and dark themes are equal citizens. Every colour has a dark counterpart."
+    ],
+    "rules": [
+      {
+        "name": "The Status Owns Colour Rule",
+        "body": "Green, red and amber mean up, down and degraded, nothing else. Never use them for decoration, category coding or emphasis. Red appears elsewhere only for destructive actions and errors.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Accent Rule",
+        "body": "Indigo is the only non-status colour. It marks interaction (primary action, focus, selection, active state) and the response-time data line. A second brand hue is not allowed.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Every number that updates or is compared (counts, percentages, milliseconds, axis ticks) uses `tabular-nums`, so values don't jitter when they refresh.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Board Rule",
+        "body": "Something resting on the page never gets more than `shadow-xs`. Larger shadows are only for things that float (toasts, tooltips, dialogs, drawers).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** show what is down, since when, and whether it recovered first on every monitoring screen, and check it at phone width (390px).",
+      "**Do** keep status colours (#10b981 up, #f43f5e down, #f59e0b degraded) strictly for status. Use emerald/rose 600 for text in light mode and 400 in dark mode.",
+      "**Do** use `tabular-nums` on every changing number and monospace for SHAs, keys and raw values.",
+      "**Do** keep things compact: 14px body, 12px labels, 16–20px card padding. Rely on neutral space and hairlines (#e4e4e7 / #27272a) to keep a dense screen calm.",
+      "**Do** give every colour and surface a dark-mode counterpart, and check both themes.",
+      "**Do** use 16px inputs on phones, safe-area utilities (`safe-x`, `pt-safe`, `pb-safe`) and bottom-sheet modals.",
+      "**Do** keep motion short and functional (150ms fade, 200ms slide-up) and respect `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** build a Grafana-style NOC wall: no dark neon panels, no glowing accents, no screens of competing charts.",
+      "**Don't** use green, red or amber decoratively, or add a second accent colour next to indigo.",
+      "**Don't** put more than `shadow-xs` on anything resting on the page; heavier shadows are only for toasts, tooltips, modals and drawers.",
+      "**Don't** load web fonts or assets from a CDN. The strict CSP and the self-contained image rule them out.",
+      "**Don't** add inline scripts or inline event handlers that the CSP would block.",
+      "**Don't** pulse anything except *up* and *down* status dots."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "308f60d32ccb10a9e08bb8b0c14bb96273459501ca1dabf0b52c78503159b3c8"
+  }
+}

@@ -1,5 +1,5 @@
 import tls from 'node:tls';
-import { daysUntil, elapsed, errorMessage, type Checker, type CheckOutcome } from './types.js';
+import { daysUntil, elapsed, errorMessage, plural, type Checker, type CheckOutcome } from './types.js';
 
 export const tlsChecker: Checker = ({ config, timeoutMs }) =>
   new Promise<CheckOutcome>((resolve) => {
@@ -22,8 +22,8 @@ export const tlsChecker: Checker = ({ config, timeoutMs }) =>
       }
       const threshold = Number(config.certExpiryDays ?? 14);
       if (days < threshold) {
-        return done({ ok: false, latencyMs, message: `Certificate expires in ${days} day(s)`, certDaysRemaining: days });
+        return done({ ok: false, latencyMs, message: `Certificate expires in ${plural(days, 'day')}`, certDaysRemaining: days });
       }
-      done({ ok: true, latencyMs, message: `Certificate valid for ${days} day(s)`, certDaysRemaining: days });
+      done({ ok: true, latencyMs, message: `Certificate valid for ${plural(days, 'day')}`, certDaysRemaining: days });
     });
   });

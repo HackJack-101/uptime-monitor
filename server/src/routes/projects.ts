@@ -20,7 +20,7 @@ const projectSchema = z
   .object({
     name: z.string().trim().min(1).max(80),
     description: z.string().trim().max(500).default(''),
-    color: z.string().regex(/^#[0-9a-fA-F]{6}$/).default('#6366f1'),
+    color: z.string().regex(/^#[0-9a-fA-F]{6}$/).default('#475569'),
   })
   .extend(checkSettingsSchema.shape);
 

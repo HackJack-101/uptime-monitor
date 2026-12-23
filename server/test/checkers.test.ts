@@ -3,7 +3,7 @@ import net from 'node:net';
 import type { AddressInfo } from 'node:net';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { redact, runCheck } from '../src/checkers/index.js';
-import { isSafeHost, statusMatcher } from '../src/checkers/types.js';
+import { isSafeHost, plural, statusMatcher } from '../src/checkers/types.js';
 
 let server: http.Server;
 let base: string;
@@ -98,5 +98,14 @@ describe('tcp checker', () => {
 describe('redact', () => {
   it('removes secret values from messages', () => {
     expect(redact('connect to https://user:hunter22@host failed', { password: 'hunter22' })).toBe('connect to https://user:••••@host failed');
+  });
+});
+
+describe('plural', () => {
+  it('writes "1 day" and "N days" instead of "day(s)"', () => {
+    expect(plural(1, 'day')).toBe('1 day');
+    expect(plural(-1, 'day')).toBe('-1 day');
+    expect(plural(0, 'day')).toBe('0 days');
+    expect(plural(61, 'day')).toBe('61 days');
   });
 });

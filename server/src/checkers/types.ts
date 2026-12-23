@@ -26,6 +26,11 @@ export function errorMessage(err: unknown): string {
   return String(err);
 }
 
+/** "1 day", "3 days" (English alert and check texts). */
+export function plural(n: number, word: string): string {
+  return `${n} ${Math.abs(n) === 1 ? word : `${word}s`}`;
+}
+
 export function daysUntil(date: Date): number {
   return Math.floor((date.getTime() - Date.now()) / 86_400_000);
 }

@@ -5,10 +5,10 @@ import { dateTime, STATUS_COLOR, STATUS_LABEL } from '../lib/format';
 import type { Heartbeat, MonitorStatus } from '../lib/types';
 
 /** Row of small bars showing the latest check results. */
-export function HeartbeatBar({ beats, slots = 30, className }: { beats: Heartbeat[]; slots?: number; className?: string }) {
+export function HeartbeatBar({ beats, slots = 30, compact, className }: { beats: Heartbeat[]; slots?: number; compact?: boolean; className?: string }) {
   const padded: (Heartbeat | null)[] = [...Array(Math.max(0, slots - beats.length)).fill(null), ...beats.slice(-slots)];
   return (
-    <div className={clsx('flex h-7 items-stretch gap-[2px] sm:gap-[3px]', className)}>
+    <div aria-hidden={compact || undefined} className={clsx('flex items-stretch', compact ? 'h-5 gap-[2px]' : 'h-7 gap-[2px] sm:gap-[3px]', className)}>
       {padded.map((b, i) => (
         <div
           key={i}

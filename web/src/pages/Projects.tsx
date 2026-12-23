@@ -8,7 +8,11 @@ import { api, errorText } from '../lib/api';
 import { t } from '../i18n';
 import type { Project } from '../lib/types';
 
-export const PROJECT_COLORS = ['#6366f1', '#0ea5e9', '#10b981', '#f59e0b', '#ef4444', '#ec4899', '#8b5cf6', '#14b8a6', '#64748b'];
+/**
+ * Project swatches sit next to status dots, so none of them may read as a status colour (green, amber,
+ * red, sky) or as the brand indigo. Server migration 005 moved older projects onto this palette.
+ */
+export const PROJECT_COLORS = ['#475569', '#0e7490', '#9333ea', '#c026d3', '#db2777', '#78716c'];
 
 export function ColorPicker({ value, onChange }: { value: string; onChange: (c: string) => void }) {
   return (

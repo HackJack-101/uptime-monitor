@@ -31,7 +31,7 @@ function ThemeToggle() {
             applyTheme(value);
           }}
           className={clsx(
-            'flex flex-1 items-center justify-center rounded-md py-1.5 transition-colors',
+            'flex flex-1 items-center justify-center rounded-md py-2.5 transition-colors lg:py-1.5',
             theme === value ? 'bg-white text-zinc-900 shadow-sm dark:bg-zinc-700 dark:text-white' : 'text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200',
           )}
         >
@@ -50,7 +50,7 @@ function BuildInfo({ meta }: { meta: Meta }) {
     </span>
   );
   return (
-    <p className="flex items-center gap-1.5 px-2 text-[11px] text-zinc-400">
+    <p className="flex items-center gap-1.5 px-2 text-[11px] text-zinc-500 dark:text-zinc-400">
       <span>v{meta.version}</span>
       {sha && (
         <>
@@ -75,7 +75,7 @@ function NavItem({ to, icon: Icon, children, end }: { to: string; icon: typeof A
       end={end}
       className={({ isActive }) =>
         clsx(
-          'flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors',
+          'flex min-h-11 items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors lg:min-h-0',
           isActive
             ? 'bg-zinc-900/[0.04] text-zinc-900 dark:bg-white/[0.06] dark:text-white'
             : 'text-zinc-600 hover:bg-zinc-900/[0.03] hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/[0.04] dark:hover:text-zinc-100',
@@ -122,13 +122,13 @@ function Sidebar({ onLogout }: { onLogout: () => void }) {
             <UserCircle className="size-7 shrink-0 text-zinc-400" strokeWidth={1.5} />
             <div className="min-w-0">
               <div className="truncate text-sm font-medium">{user?.name}</div>
-              <div className="truncate text-xs text-zinc-500">{user && t(`role.${user.role}`)}</div>
+              <div className="truncate text-xs text-zinc-500 dark:text-zinc-400">{user && t(`role.${user.role}`)}</div>
             </div>
           </NavLink>
           <button
             type="button"
             onClick={onLogout}
-            className="rounded-lg p-2 text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+            className="flex size-11 items-center justify-center rounded-lg text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 lg:size-9 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
             aria-label={t('layout.signOut')}
             title={t('layout.signOut')}
           >
@@ -171,7 +171,7 @@ export function Layout() {
           </div>
           <span className="font-semibold tracking-tight">Uptime Monitor</span>
         </div>
-        <button type="button" onClick={() => setOpen(true)} className="-mr-2 rounded-lg p-2 hover:bg-zinc-100 dark:hover:bg-zinc-800" aria-label={t('layout.openMenu')}>
+        <button type="button" onClick={() => setOpen(true)} className="-mr-2.5 flex size-11 items-center justify-center rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800" aria-label={t('layout.openMenu')}>
           <Menu className="size-5" />
         </button>
         </div>
@@ -182,7 +182,7 @@ export function Layout() {
         <div className="fixed inset-0 z-50 lg:hidden">
           <div className="absolute inset-0 animate-fade-in bg-zinc-950/40 backdrop-blur-sm" onClick={() => setOpen(false)} />
           <aside className="pt-safe pb-safe absolute inset-y-0 left-0 w-72 max-w-[85vw] animate-slide-up bg-white pl-[env(safe-area-inset-left)] shadow-2xl dark:bg-zinc-900">
-            <button type="button" onClick={() => setOpen(false)} className="absolute top-4 right-3 rounded-lg p-2 hover:bg-zinc-100 dark:hover:bg-zinc-800" aria-label={t('layout.closeMenu')}>
+            <button type="button" onClick={() => setOpen(false)} className="absolute top-2.5 right-2 flex size-11 items-center justify-center rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800" aria-label={t('layout.closeMenu')}>
               <X className="size-4" />
             </button>
             <Sidebar onLogout={logout} />

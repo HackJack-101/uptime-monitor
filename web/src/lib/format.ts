@@ -27,6 +27,15 @@ export function dateTime(iso: string): string {
   return new Date(iso).toLocaleString(getLocale(), { dateStyle: 'medium', timeStyle: 'short' });
 }
 
+/** Time of day for today ("09:12"), date and time otherwise ("Dec 21, 09:12"). */
+export function clock(iso: string): string {
+  const date = new Date(iso);
+  const sameDay = date.toDateString() === new Date().toDateString();
+  return sameDay
+    ? date.toLocaleTimeString(getLocale(), { hour: '2-digit', minute: '2-digit' })
+    : date.toLocaleString(getLocale(), { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+}
+
 export function seconds(s: number): string {
   if (s < 60) return t('unit.s', s);
   if (s % 3600 === 0) return t('unit.h', s / 3600);

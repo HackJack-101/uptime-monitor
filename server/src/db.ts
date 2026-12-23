@@ -201,6 +201,19 @@ const migrations: string[] = [
   /* 004 - per-user interface language (NULL = follow the browser) */ `
   ALTER TABLE users ADD COLUMN locale TEXT;
   `,
+  /* 005 - project colours no longer reuse status colours (green, amber, red, sky) or the brand indigo */ `
+  UPDATE projects SET color = CASE lower(color)
+    WHEN '#6366f1' THEN '#475569'
+    WHEN '#64748b' THEN '#475569'
+    WHEN '#0ea5e9' THEN '#0e7490'
+    WHEN '#14b8a6' THEN '#0e7490'
+    WHEN '#10b981' THEN '#0e7490'
+    WHEN '#f59e0b' THEN '#78716c'
+    WHEN '#ef4444' THEN '#db2777'
+    WHEN '#ec4899' THEN '#db2777'
+    WHEN '#8b5cf6' THEN '#9333ea'
+    ELSE color END;
+  `,
 ];
 
 export class Database {

@@ -3,6 +3,7 @@ import { config } from '../config.js';
 import type { SecretBox } from '../crypto.js';
 import { nowIso, type Database } from '../db.js';
 import type { ChannelRow, MonitorRow, MonitorStatus, ProjectRow, RuleEvent, RuleRow } from '../types.js';
+import { plural } from '../checkers/types.js';
 import { sendNotification, type EventKind, type NotificationMessage } from './senders.js';
 
 interface StateRow {
@@ -79,7 +80,7 @@ function buildMessage(event: EventKind, t: CheckTransition): NotificationMessage
     down: `${m.name} is DOWN`,
     up: `${m.name} is back UP`,
     degraded: `${m.name} is DEGRADED`,
-    cert_expiring: `${m.name}: certificate expires in ${t.certDaysRemaining} day(s)`,
+    cert_expiring: `${m.name}: certificate expires in ${plural(t.certDaysRemaining ?? 0, 'day')}`,
     test: 'Test notification',
   };
   return {

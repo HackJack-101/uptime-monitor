@@ -156,7 +156,7 @@ export function CardHeader({ title, description, actions }: { title: ReactNode; 
   return (
     <div className="flex flex-wrap items-start justify-between gap-3 border-b border-zinc-100 px-5 py-4 dark:border-zinc-800/80">
       <div className="min-w-0">
-        <h3 className="text-sm font-semibold">{title}</h3>
+        <h2 className="text-sm font-semibold">{title}</h2>
         {description && <p className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">{description}</p>}
       </div>
       {actions && <div className="flex items-center gap-2">{actions}</div>}
@@ -208,6 +208,11 @@ export function Spinner({ className }: { className?: string }) {
   return <Loader2 className={clsx('size-5 animate-spin text-zinc-400', className)} />;
 }
 
+/** Placeholder block shown while data loads (keeps the page layout instead of a lone spinner). */
+export function Skeleton({ className }: { className?: string }) {
+  return <div aria-hidden className={clsx('animate-pulse rounded-md bg-zinc-200/70 dark:bg-zinc-800/70', className)} />;
+}
+
 export function PageLoader() {
   return (
     <div className="flex h-64 items-center justify-center">
@@ -229,7 +234,7 @@ export function Badge({ children, tone = 'zinc', className }: { children: ReactN
 
 export function StatusDot({ status, pulse = true, className }: { status: MonitorStatus; pulse?: boolean; className?: string }) {
   return (
-    <span className={clsx('relative inline-flex size-2.5 shrink-0 rounded-full', STATUS_COLOR[status], pulse && (status === 'up' || status === 'down') && 'pulse-dot', className)} />
+    <span className={clsx('relative inline-flex size-2.5 shrink-0 rounded-full', STATUS_COLOR[status], pulse && status === 'down' && 'pulse-dot', className)} />
   );
 }
 

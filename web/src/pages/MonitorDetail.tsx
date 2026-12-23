@@ -7,7 +7,7 @@ import { HeartbeatBar, LatencyChart } from '../components/charts';
 import { RulesPanel } from '../components/NotificationPanels';
 import { Button, Card, CardHeader, ConfirmDialog, EmptyState, PageHeader, PageLoader, StatusBadge, Tabs, useToast } from '../components/ui';
 import { useMeta } from '../hooks/useAuth';
-import { t, type MessageKey } from '../i18n';
+import { t, tCheck, type MessageKey } from '../i18n';
 import { api, errorText } from '../lib/api';
 import { dateTime, duration, ms, pct, seconds, STATUS_COLOR, STATUS_LABEL, timeAgo } from '../lib/format';
 import { monitorQuery } from '../lib/queries';
@@ -188,7 +188,7 @@ export function MonitorDetailPage() {
               <CardHeader title={t('monitor.currentStatus')} />
               <dl className="divide-y divide-zinc-100 text-sm dark:divide-zinc-800/80">
                 {[
-                  [t('monitor.lastMessage'), m.last_message ?? '—'],
+                  [t('monitor.lastMessage'), m.last_message ? tCheck(m.last_message) : '—'],
                   [t('monitor.statusSince'), m.status_changed_at ? `${dateTime(m.status_changed_at)} (${duration(m.status_changed_at)})` : '—'],
                   [t('checkSettings.interval'), `${seconds(eff.intervalS)}${m.interval_s === null ? ` (${t('monitor.inherited')})` : ''}`],
                   [t('checkSettings.timeout'), `${seconds(eff.timeoutS)}${m.timeout_s === null ? ` (${t('monitor.inherited')})` : ''}`],
@@ -225,7 +225,7 @@ export function MonitorDetailPage() {
                           {i.resolved_at ? t('monitor.resolvedAfter', duration(i.started_at, i.resolved_at)) : t('monitor.ongoingFor', duration(i.started_at))}
                         </span>
                       </div>
-                      <p className="mt-0.5 truncate text-xs text-zinc-500">{i.cause}</p>
+                      <p className="mt-0.5 truncate text-xs text-zinc-500 dark:text-zinc-400">{tCheck(i.cause)}</p>
                     </li>
                   ))}
                 </ul>
@@ -256,7 +256,7 @@ export function MonitorDetailPage() {
                         </span>
                       </td>
                       <td className="px-5 py-2 text-right tabular-nums">{ms(r.latency_ms)}</td>
-                      <td className="hidden max-w-md truncate px-5 py-2 text-zinc-500 sm:table-cell">{r.message}</td>
+                      <td className="hidden max-w-md truncate px-5 py-2 text-zinc-500 sm:table-cell dark:text-zinc-400">{tCheck(r.message)}</td>
                     </tr>
                   ))}
                 </tbody>

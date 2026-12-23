@@ -1,5 +1,6 @@
 import { Fragment, useEffect, type ReactNode } from 'react';
 import { useAuth } from '../hooks/useAuth';
+import { CHECK_MESSAGES } from './checks';
 import { en } from './en';
 import { fr, frServer } from './fr';
 
@@ -63,6 +64,18 @@ export function tServer(text: string): string {
   for (const [re, translate] of dict.patterns) {
     const match = re.exec(text);
     if (match) return translate(...match.slice(1));
+  }
+  return text;
+}
+
+/** Translate a stored check result (last message, incident cause), keeping unknown texts as they are. */
+export function tCheck(text: string | null | undefined): string {
+  if (!text) return '';
+  const { exact, rules } = CHECK_MESSAGES[current];
+  if (Object.hasOwn(exact, text)) return exact[text]!;
+  for (const [re, translate] of rules) {
+    const match = re.exec(text);
+    if (match) return translate(tCheck, ...match.slice(1));
   }
   return text;
 }

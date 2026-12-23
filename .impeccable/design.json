@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T15:14:27+00:00",
+  "generatedAt": "2026-12-23T11:31:33+00:00",
   "title": "Design System: Uptime Monitor",
   "extensions": {
     "colorMeta": {
@@ -386,7 +386,7 @@
       {
         "name": "pulse-ring",
         "value": "2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
-        "purpose": "Up/down status dots only."
+        "purpose": "Down status dots only."
       },
       {
         "name": "colors",
@@ -481,7 +481,7 @@
       "Status colour is the loudest thing on any screen, and it always means a state.",
       "Neutral zinc surfaces, hairline borders, almost no shadow.",
       "Compact type with tabular figures. Monospace for hashes, SHAs and raw values.",
-      "Phone-first: 16px inputs on iOS, safe-area padding, bottom-sheet modals, stacked actions.",
+      "Phone-first: the page title states the situation (\"1 down, 1 degraded\"), 16px inputs on iOS, 44px touch targets, safe-area padding, bottom-sheet modals, stacked actions.",
       "Light and dark themes are equal citizens. Every colour has a dark counterpart."
     ],
     "rules": [
@@ -496,6 +496,16 @@
         "section": "colors"
       },
       {
+        "name": "The Quiet Swatch Rule",
+        "body": "Project swatches sit right next to status dots, so they come from a palette that can't be mistaken for a status or the accent: slate #475569 (default), cyan #0e7490, purple #9333ea, fuchsia #c026d3, pink #db2777, stone #78716c. Never green, amber, red, sky or indigo.",
+        "section": "colors"
+      },
+      {
+        "name": "The Answer First Rule",
+        "body": "On a monitoring screen, the largest text answers \"what is down, and for how long\". A row that is down or degraded says so in words with its duration (\"Down for 2h 14m · since 09:12\"), not only with a coloured dot or the age of the last check.",
+        "section": "typography"
+      },
+      {
         "name": "The Tabular Figures Rule",
         "body": "Every number that updates or is compared (counts, percentages, milliseconds, axis ticks) uses `tabular-nums`, so values don't jitter when they refresh.",
         "section": "typography"
@@ -508,7 +518,7 @@
     ],
     "dos": [
       "**Do** show what is down, since when, and whether it recovered first on every monitoring screen, and check it at phone width (390px).",
-      "**Do** keep status colours (#10b981 up, #f43f5e down, #f59e0b degraded) strictly for status. Use emerald/rose 600 for text in light mode and 400 in dark mode.",
+      "**Do** keep status colours (#10b981 up, #f43f5e down, #f59e0b degraded) strictly for status. Use emerald/rose/amber 700 for small text in light mode and 400 in dark mode.",
       "**Do** use `tabular-nums` on every changing number and monospace for SHAs, keys and raw values.",
       "**Do** keep things compact: 14px body, 12px labels, 16–20px card padding. Rely on neutral space and hairlines (#e4e4e7 / #27272a) to keep a dense screen calm.",
       "**Do** give every colour and surface a dark-mode counterpart, and check both themes.",
@@ -521,12 +531,13 @@
       "**Don't** put more than `shadow-xs` on anything resting on the page; heavier shadows are only for toasts, tooltips, modals and drawers.",
       "**Don't** load web fonts or assets from a CDN. The strict CSP and the self-contained image rule them out.",
       "**Don't** add inline scripts or inline event handlers that the CSP would block.",
-      "**Don't** pulse anything except *up* and *down* status dots."
+      "**Don't** pulse anything except *down* status dots.",
+      "**Don't** use a greeting or decoration as a page title where the status could go."
     ]
   },
   "designMdFingerprint": {
     "algorithm": "sha256",
     "normalization": "lf-v1",
-    "digest": "308f60d32ccb10a9e08bb8b0c14bb96273459501ca1dabf0b52c78503159b3c8"
+    "digest": "a984a3b1ba8c782dab15a6bbf2e774b2d278f1595fbbef62beb99e8bd945eb77"
   }
 }
